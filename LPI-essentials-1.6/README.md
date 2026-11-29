@@ -1,0 +1,1 @@
+# Certificazione Linux LPI Essentials
